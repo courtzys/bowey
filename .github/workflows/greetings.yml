@@ -1,0 +1,19 @@
+name: welcome
+
+on: [pull_request_target, issues]
+
+jobs:
+  greeting:~~~---~~ 　{user}　**welcome**．
+<a:1_role5star:1446476702426333266> read our [core](https://discord.com/channels/1446468039347408958/1446470741854785651), [announce](https://discord.com/channels/1446468039347408958/1446470771097469018) & [discord](https://discord.com/channels/1446468039347408958/1446470790546718730)
+　𓂃ㆍchoose your [roles](https://discord.com/channels/1446468039347408958/1446471504291168469) & [colours](https://discord.com/channels/1446468039347408958/1446471571479724113)
+<a:zz_StarRollPink:1438757214935322694>  [talk](https://discord.com/channels/1446468039347408958/1446470822754517074) & [partner](https://discord.com/channels/1446468039347408958/1446471673795842058) with us
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      pull-requests: write
+    steps:
+    - uses: actions/first-interaction@v1
+      with:
+        repo-token: ${{ secrets.GITHUB_TOKEN }}
+        issue-message: "Message that will be displayed on users' first issue"
+        pr-message: "Message that will be displayed on users' first pull request"
